@@ -1,0 +1,9 @@
+[build]
+  publish = "src"
+  command = ""
+
+[[redirects]]
+  from = "/"
+  to = "/home.html"
+  status = 200
+  force = true
