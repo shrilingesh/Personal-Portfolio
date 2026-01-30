@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Lingesh Portfolio</title>
+		<link rel="stylesheet" href="./styles.css" />
+		<link rel="stylesheet" href="./contact.css" />
+		<script
+			src="https://kit.fontawesome.com/c900c4f3f1.js"
+			crossorigin="anonymous"
+		></script>
+	</head>
+	<body class="grid">
+		<header>
+			<div class="menu flex">
+				<a
+					class="homePage"
+					style="border-style: initial"
+					href="./home.html"
+					aria-label="front end logo"
+				>
+					<img class="logo" src="./img/front end.svg" alt="logo" />
+				</a>
+
+				<nav class="navbar flex">
+					<a href="./home.html">Home</a>
+					<a href="./about.html">About</a>
+					<a href="./skills.html">Skills</a>
+					<a style="border-style: initial">Contact</a>
+				</nav>
+			</div>
+		</header>
+
+		<nav role="" class="socialMedia flex">
+			<i name="facebook" class="fa-brands fa-facebook"></i>
+			<i class="fa fa-instagram"></i>
+			<i class="fa fa-github" aria-hidden="true"></i>
+			<i class="fa fa-linkedin" aria-hidden="true"></i>
+		</nav>
+
+		<form
+			class="userForms flex"
+			action="./forms/form-user-data"
+			method="get"
+		>
+			<fieldset class="flex">
+				<label for="username">User Name*</label>
+				<input
+					id="username"
+					placeholder="Design your username"
+					type="text"
+					maxlength="30"
+					pattern="[a-zA-Z][a-zA-z0-9_]+"
+					required
+				/>
+			</fieldset>
+			<fieldset class="flex">
+				<label for="email">E-mail*</label>
+				<input
+					id="email"
+					placeholder="Your Email Please"
+					type="email"
+					required
+				/>
+			</fieldset>
+			<fieldset class="flex">
+				<label for="message">Message</label>
+				<textarea
+					id="message"
+					placeholder="This can be an advice or a quote or the usual Feedback :)"
+					maxlength="500"
+				></textarea>
+			</fieldset>
+			<fieldset class="flex">
+				<input name="value" type="submit" value="submit" />
+			</fieldset>
+		</form>
+
+		<footer>
+			<p>
+				Front End Developer --- Front end Developer --- Front End
+				Developer
+			</p>
+		</footer>
+	</body>
+</html>

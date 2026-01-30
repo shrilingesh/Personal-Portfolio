@@ -1,0 +1,15 @@
+/* GRIDS   */
+.grid {
+	height: 100%;
+	display: grid;
+	grid-template-rows: 5;
+	grid-template-columns: 4;
+	gap: 20px;
+
+	grid-template-areas:
+		'h h h h'
+		'm s s z'
+		'm s s z'
+		'm s s c'
+		'f f f f';
+}

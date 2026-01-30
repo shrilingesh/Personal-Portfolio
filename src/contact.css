@@ -1,0 +1,59 @@
+/* FORMS  */
+.userForms {
+	grid-area: c;
+	background-color: rgb(132, 105, 175);
+	border: 2px solid red;
+	flex-direction: column;
+	justify-content: center;
+	/* flex-wrap: wrap; */
+	/* justify-items: center; */
+	max-width: 497px;
+}
+
+.userForms > fieldset {
+	color: black;
+	border: none;
+
+	justify-content: center;
+	align-items: center;
+}
+
+.userForms > fieldset > label {
+	padding: 1em 40px 1em 10px;
+}
+.userForms > fieldset > textarea {
+	min-height: 50px;
+}
+.userForms > fieldset input[type='submit'] {
+	border: 2px solid orange;
+	background-color: yellow;
+	margin: 10px 150px;
+
+	/* align-items: center; */
+	/* justify-self: center; */
+}
+
+/* FORM CONTROL  */
+input:user-invalid {
+	border: 2px dashed red;
+}
+input:user-invalid:required {
+	background-image: linear-gradient(to right, pink, lightgreen);
+}
+
+/* ---------------------------------------------- */
+/* GRID  */
+.grid {
+	height: 100%;
+	display: grid;
+	grid-template-rows: 5;
+	grid-template-columns: 4;
+	gap: 20px;
+
+	grid-template-areas:
+		'h h h h'
+		'm c c c'
+		'm c c c'
+		'm c c c'
+		'f f f f';
+}

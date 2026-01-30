@@ -1,0 +1,44 @@
+/* BODY */
+
+/*MAIN*/
+
+.experience {
+	grid-area: e;
+}
+.selfie {
+	grid-area: s;
+}
+.clients {
+	grid-area: l;
+}
+
+.empty {
+	grid-area: z;
+}
+
+.homeIntro {
+	grid-area: c;
+	/* grid-template-columns: repeat(3,1fr); */
+	/* background-color: silver; */
+	/* flex: 2; */
+	padding: 1em 2em;
+	margin: 0 auto;
+	/* justify-content: end; */
+}
+
+/* ------------------------------------------------------- */
+/* GRIDS   */
+.grid {
+	height: 100%;
+	display: grid;
+	grid-template-rows: 5;
+	grid-template-columns: 4;
+	gap: 20px;
+
+	grid-template-areas:
+		'h h h h'
+		'm s s z'
+		'm s s z'
+		'm s s c'
+		'f f f f';
+}
